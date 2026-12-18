@@ -1,0 +1,52 @@
+therealak1234_db_user
+
+STHext7nSUgeepiC
+
+mongodb+srv://therealak1234_db_user:STHext7nSUgeepiC@cluster0.evgdnye.mongodb.net/
+
+Enviornmental variable are dynamic named key value pairs stored outside the source code that configure how software and operating systems run
+
+Dotenv is lightweight library and utility tool that loads enviornment variables from a .enc file into your application enviornment(such as process.env in node.js) .
+
+----> Middleware
+
+Middleware is a function that executes between the client's request and the server's response.
+Middleware is used to process requests, perform specific tasks, and control the request-response cycle.
+
+Different Types of Middleware in Express.js
+
+1. Application-Level Middleware
+
+- Applied to the entire application using app.use().
+- Executes for every matching request.
+
+2. Router-Level Middleware
+
+- Applied to a specific router.
+- Used to handle requests for particular routes.
+
+3. Built-in Middleware
+
+- Provided by Express.js itself.
+- Used for common tasks.
+
+4. Third-Party Middleware
+
+- Developed by external developers.
+- Installed using npm.
+
+5. Error-Handling Middleware
+
+- Used to handle errors in an Express application.
+- It has four parameters: err, req, res, and next.
+
+
+
+Multer is an npm package commonly used in Node.js applications for handling multipart/form data, particularly for file uploads. It simplifies the process of handling file uploads by providing middleware that can be easily integrated into Express.js applications.
+
+Features of npm multer
+File Uploads: Allows uploading files from client-side forms to the server.
+Middleware: Integrates seamlessly with Express.js middleware, making it easy to handle file uploads within routes.
+File Storage: Provides options for storing uploaded files on the server, such as in-memory storage, disk storage, or using a custom storage engine.
+File Filtering: Supports filtering uploaded files based on file type, size, and other criteria.
+Error Handling: Offers error handling for file uploads, including handling file size limits, invalid file types, and other upload-related errors.
